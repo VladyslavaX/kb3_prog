@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI</title>
+</head>
+<body>
+    <p id="vek"></p>
+    <script>
+        let zaklad = Number(prompt("Zadej svůj věk"));
+        let vysledek;
+        if (zaklad >= 18) {
+            vysledek = "dospělý"}
+        else {vysledek = "ne dospělý"}
+        document.getElementById("vek").innerHTML = "Jsi: " + vysledek;
+    </script> 
+</body>
+</html>
